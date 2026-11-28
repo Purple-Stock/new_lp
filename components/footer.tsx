@@ -83,6 +83,15 @@ export function Footer() {
               : "Terms of Use",
         href: "/termos-de-uso",
       },
+      {
+        name:
+          language === "pt"
+            ? "Exclusão de Conta"
+            : language === "fr"
+              ? "Suppression de compte"
+              : "Account Deletion",
+        href: "/exclusao-de-conta",
+      },
     ],
     social: [
       {

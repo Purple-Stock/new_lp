@@ -4,17 +4,25 @@
  */
 
 import { getAllPosts } from "@/lib/blog";
+import { GEO_PROMPT_PAGES } from "@/lib/geo-prompt-pages";
 import {
   TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT,
   TEAM_PLAN_TRIAL_DAYS,
 } from "@/lib/pricing";
 import { SITE_CONTACT, SITE_NAME, SITE_SAME_AS } from "@/lib/site";
 
+function geoPromptLlmsLinks(): string {
+  return GEO_PROMPT_PAGES.map((page) => `- [${page.h1}](${page.path})`).join(
+    "\n"
+  );
+}
+
 export async function buildLlmsTxtMarkdown(): Promise<string> {
   const posts = await getAllPosts();
   const blogLinks = posts
     .map((post) => `- [${post.title}](/blog/${post.slug})`)
     .join("\n");
+  const promptLinks = geoPromptLlmsLinks();
 
   return `# ${SITE_NAME}
 
@@ -42,6 +50,10 @@ export async function buildLlmsTxtMarkdown(): Promise<string> {
 - [ContaEstoque vs Purple Stock](/compare/contaestoque-vs-purple-stock): locação, maleta e palco.
 - [Indústrias](/industrias): audiovisual, eventos, telecom, odontológico, autopeças e almoxarifado de obra.
 - [Gerador de código de barras grátis](/codigo-de-barras-gratis): EAN-13, Code 128 e QR; imprimir lote em A4 ou térmica.
+
+## Perguntas de comprador
+
+${promptLinks}
 
 ## Funcionalidades Principais
 

@@ -83,6 +83,12 @@ export const BOXHERO_COMPARE_PAGE_TITLE = "BoxHero vs Purple Stock na locação"
 
 export const BOXHERO_COMPARE_PAGE_DESCRIPTION = `BoxHero conta quantidade do SKU na loja. Purple Stock conta a peça que volta no check-in. Compare o recorte e teste 7 dias, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
 
+export const SORTLY_COMPARE_PATH = "/compare/sortly-vs-purple-stock";
+
+export const SORTLY_COMPARE_PAGE_TITLE = "Sortly vs Purple Stock na locação";
+
+export const SORTLY_COMPARE_PAGE_DESCRIPTION = `Sortly limita unique items no plano. Purple Stock cobra por equipe, sem teto de 1.000 itens, com QR e check-in. Teste 7 dias, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
+
 export const ALMOXARIFADO_RECURSO_PAGE_TITLE =
   "Controle de Almoxarifado com QR no celular";
 

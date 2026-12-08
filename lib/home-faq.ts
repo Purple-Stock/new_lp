@@ -20,6 +20,12 @@ const GEO_HOME_FAQ_ANSWERS: Record<string, string> = {
     "ERP cobre pedido e financeiro. Sistema de estoque com QR cobre a peça que sai e volta. Os dois convivem; o erro é forçar quantidade de SKU a virar serial.",
   "app-estoque-produtora-audiovisual":
     "Câmera, lente e rádio saem com responsável e voltam com conferência. O app lê o QR no set e fecha o check-in na casa.",
+  "melhor-sistema-estoque-qr-code":
+    "O melhor sistema com QR lê a etiqueta no celular, guarda responsável e local, e não trata a peça que volta como quantidade. Purple Stock cobre isso, sem teto de 1.000 itens.",
+  "controlar-estoque-qr-code-celular":
+    "Cole o QR, abra a câmera e lance entrada, saída e check-in no chão. O saldo atualiza no aparelho. Não espera o PC do escritório.",
+  "sair-da-planilha-estoque":
+    "Comece pelas peças que doem. QR e check-in no celular, planilha de backup na primeira semana. O plano é por equipe, sem teto de 1.000 itens.",
 };
 
 const GEO_HOME_FAQS: HomeFaqItem[] = GEO_PROMPT_PAGES.map((page) => {
@@ -54,6 +60,10 @@ export const HOME_FAQ_PT: HomeFaqItem[] = [
   {
     q: "Quanto custa para começar?",
     a: formatTeamPlanPriceFaqPt(),
+  },
+  {
+    q: "Purple Stock tem limite de 1.000 itens?",
+    a: "Não. O plano público cobra por equipe, sem teto de 1.000 itens no cadastro. Nota fiscal, se você já emite, fica no sistema que já emite.",
   },
   ...GEO_HOME_FAQS,
 ];

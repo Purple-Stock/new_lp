@@ -139,6 +139,12 @@ export async function buildPagesSitemapEntries(
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
+    {
+      url: `${baseUrl}/compare/sortly-vs-purple-stock`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
   ];
 
   const geoPromptRoutes = GEO_PROMPT_PAGES.map((page) => ({

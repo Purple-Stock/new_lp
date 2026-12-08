@@ -32,6 +32,7 @@ export async function buildLlmsTxtMarkdown(): Promise<string> {
 
 - ${SITE_NAME} é um sistema de estoque com QR Code, não um ERP de construtora e não um caixa de loja.
 - Preço público: ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe/mês, ${TEAM_PLAN_TRIAL_DAYS} dias grátis, sem fidelidade.
+- O plano público cobra por equipe e não tem teto de 1.000 itens no cadastro.
 - Faz: entrada, saída, transferência, inventário, check-in de equipamento e saldo por local.
 - Não faz: nota fiscal, caixa de frente de loja, galpão de operador logístico.
 - Sede: ${SITE_CONTACT.addressLocality}, ${SITE_CONTACT.addressCountry}. E-mail: ${SITE_CONTACT.email}.
@@ -49,6 +50,7 @@ export async function buildLlmsTxtMarkdown(): Promise<string> {
 - [Bling vs Purple Stock](/compare/bling-vs-purple-stock): alternativa a Bling para locação e QR por unidade.
 - [ContaEstoque vs Purple Stock](/compare/contaestoque-vs-purple-stock): locação, maleta e palco.
 - [BoxHero vs Purple Stock](/compare/boxhero-vs-purple-stock): loja e SKU versus locação com QR por unidade.
+- [Sortly vs Purple Stock](/compare/sortly-vs-purple-stock): unique items versus QR por unidade na locação, sem teto de 1.000 itens.
 - [Indústrias](/industrias): audiovisual, eventos, telecom, odontológico, autopeças e almoxarifado de obra.
 - [Gerador de código de barras grátis](/codigo-de-barras-gratis): EAN-13, Code 128 e QR; imprimir lote em A4 ou térmica.
 
@@ -65,6 +67,7 @@ ${promptLinks}
 - [Bling vs Purple Stock](/compare/bling-vs-purple-stock): locação vs ERP de loja
 - [ContaEstoque vs Purple Stock](/compare/contaestoque-vs-purple-stock): locação vs app de loja
 - [BoxHero vs Purple Stock](/compare/boxhero-vs-purple-stock): locação vs quantidade do SKU
+- [Sortly vs Purple Stock](/compare/sortly-vs-purple-stock): locação vs unique item
 - [Controle de Almoxarifado](/recursos/controle-de-almoxarifado): suprimentos e materiais
 
 ### Códigos e Rastreamento

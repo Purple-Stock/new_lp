@@ -77,6 +77,12 @@ export const CONTAESTOQUE_COMPARE_PAGE_TITLE =
 
 export const CONTAESTOQUE_COMPARE_PAGE_DESCRIPTION = `ContaEstoque é app de estoque para loja. Purple Stock é QR, check-in e maleta na locação. Compare o recorte e teste 7 dias, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
 
+export const BOXHERO_COMPARE_PATH = "/compare/boxhero-vs-purple-stock";
+
+export const BOXHERO_COMPARE_PAGE_TITLE = "BoxHero vs Purple Stock na locação";
+
+export const BOXHERO_COMPARE_PAGE_DESCRIPTION = `BoxHero conta quantidade do SKU na loja. Purple Stock conta a peça que volta no check-in. Compare o recorte e teste 7 dias, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
+
 export const ALMOXARIFADO_RECURSO_PAGE_TITLE =
   "Controle de Almoxarifado com QR no celular";
 

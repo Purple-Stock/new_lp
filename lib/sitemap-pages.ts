@@ -1,5 +1,6 @@
 import type { SitemapEntry } from "@/lib/sitemap-blog";
 import { glossaryTerms } from "@/data/glossary";
+import { GEO_PROMPT_PAGES } from "@/lib/geo-prompt-pages";
 import { INDEXABLE_INDUSTRY_SLUGS } from "@/lib/industries-data";
 
 const FEATURE_SLUGS = [
@@ -134,6 +135,13 @@ export async function buildPagesSitemapEntries(
     },
   ];
 
+  const geoPromptRoutes = GEO_PROMPT_PAGES.map((page) => ({
+    url: `${baseUrl}${page.path}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
   const industryRoutes = INDEXABLE_INDUSTRY_SLUGS.map((industry) => ({
     url: `${baseUrl}/industrias/${industry}`,
     lastModified: now,
@@ -155,6 +163,7 @@ export async function buildPagesSitemapEntries(
     ...featureRoutes,
     ...resourceRoutes,
     ...compareRoutes,
+    ...geoPromptRoutes,
     ...industryRoutes,
     ...glossaryRoutes,
   ];

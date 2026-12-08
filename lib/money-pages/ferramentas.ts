@@ -16,7 +16,7 @@ export const FERRAMENTAS_LEDE = `Controle de ferramentas é check-out e check-in
 
 export const FERRAMENTAS_SECTIONS: MoneyPageSection[] = [
   {
-    title: "Controle ferramental não é estoque de material",
+    title: "Controle ferramental não é estoque de material?",
     paragraphs: [
       "Controle ferramental, controle de ferramentas e ferramentaria descrevem a mesma dor: a peça circula. Material consome na frente. Ferramenta volta — ou some no porta-malas, no andar, na outra obra.",
       "Se você tratar furadeira como cimento, o saldo mente. O sistema diz que tem. Na prateleira não tem. Está com o João desde terça. Controle de ferramentas fecha o ciclo: quem retirou, para qual frente, quando devolveu, se voltou com avaria.",
@@ -24,7 +24,7 @@ export const FERRAMENTAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Controle de empréstimo de ferramentas",
+    title: "Como funciona o controle de empréstimo de ferramentas?",
     paragraphs: [
       "Empréstimo de ferramentas sem responsável é “o time pegou”. Na hora da briga, “o time” não acha a serra. Check-out associa usuário logado, item e, quando fizer sentido, a frente de serviço ou o job.",
       "Check-in no mesmo dia mostra o que ficou no andar, o que quebrou e o que já pode sair amanhã. Depois de 48 horas ninguém lembra. O histórico no app substitui o caderno na parede e a foto no grupo.",
@@ -32,7 +32,7 @@ export const FERRAMENTAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Ferramentaria: oficina, canteiro e locação",
+    title: "Ferramentaria serve para oficina, canteiro e locação?",
     paragraphs: [
       "Na ferramentaria da oficina o fluxo é curto: o mecânico retira, usa, devolve. Sem check-in, a chave de impacto vira lenda. Com QR no corpo da ferramenta, a devolução é leitura, não conversa.",
       "No canteiro a distância aumenta. Container, pavimento, kombi, outra casa no mesmo condomínio. Transferência entre obras não é “leva na kombi”: é lançamento de local, com responsável.",
@@ -40,7 +40,7 @@ export const FERRAMENTAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Check-out e check-in no celular com QR",
+    title: "Como fazer check-out e check-in no celular com QR?",
     paragraphs: [
       "Etiquete o que dói perder. Furadeira, parafusadeira, martelete, serra mármore, circular, nível a laser, trena digital, andaime, compactador. Consumível e broca ficam em quantidade. O extravio caro é o ativo que circula.",
       "A câmera do celular lê o QR. Não precisa de coletor. O operator no container ou na oficina registra a saída. O viewer consulta quem está com o quê. O admin vê o relatório de ferramenta em uso e de item que não voltou.",
@@ -48,7 +48,7 @@ export const FERRAMENTAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Furadeira, serra e nível: o que etiquetar primeiro",
+    title: "Furadeira, serra e nível: o que etiquetar primeiro?",
     paragraphs: [
       "Não cadastre cada broca no dia um. Cadastre as três peças que mais somem. Cole o QR no corpo ou na caixa que sai fechada. Treine só check-out e check-in dessas peças.",
       "Quando o time devolver a primeira furadeira no histórico, o processo existe. Aí você amplia: o segundo gancho, o andaime, o kit elétrico. Implantação por etapas. Cadastro do universo no sábado é o que trava PME.",
@@ -56,7 +56,7 @@ export const FERRAMENTAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Como sair do caderno de empréstimo",
+    title: "Como sair do caderno de empréstimo?",
     paragraphs: [
       "Um caderno por encarregado vira três verdades. Uma fonte no celular evita “achei que estava com o outro”. Rode os dois em paralelo uns dias nas peças caras. Quando o time confiar na leitura, o caderno vira arquivo morto.",
       "Compra repetida da mesma furadeira é o custo escondido. Uma unidade recomprada por mês paga o sistema. O plano público cobre o time inteiro, não cobra por ferramenta.",

@@ -16,7 +16,7 @@ export const SISTEMA_LEDE = `Sistema de controle de estoque online para PME: sal
 
 export const SISTEMA_SECTIONS: MoneyPageSection[] = [
   {
-    title: "O que é um sistema de controle de estoque online",
+    title: "O que é um sistema de controle de estoque online?",
     paragraphs: [
       "Um sistema de controle de estoque online guarda o saldo na nuvem para o time inteiro ver o mesmo número. Não é uma planilha no Drive com nome “final_v3”. Não é um software que só o comprador abre no escritório.",
       "No Purple Stock o sistema de controle de estoque roda no celular e no computador. Cadastro uma vez. Movimento na hora. Histórico por item, local e pessoa. Quem está no canteiro, na van ou no depósito de trás lança; quem gerencia vê o agora.",
@@ -24,7 +24,7 @@ export const SISTEMA_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Sistema de controle de estoque vs planilha",
+    title: "Sistema de controle de estoque vs planilha: quando migrar?",
     paragraphs: [
       "Planilha resolve estoque pequeno com uma pessoa. Quando nasce o segundo local, o segundo usuário ou o item que circula, o Excel vira versão divergente. O sistema de controle de estoque tem um dono do agora: o último lançamento.",
       "Sistemas de controle de estoque e sistema para controle de estoque são a mesma busca. A diferença útil é o recorte. ERP de construtora e software de operador logístico resolvem outra dor. Aqui o recorte é QR, check-in e almoxarifado para PME.",
@@ -32,7 +32,7 @@ export const SISTEMA_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Sistema de entrada e saída de mercadoria",
+    title: "O que é um sistema de entrada e saída de mercadoria?",
     paragraphs: [
       "Sistema de entrada e saída de mercadoria é o coração do controle. Entrada na entrega. Saída com responsável. Transferência entre locais. Ajuste quando o físico não bate. Contagem no endereço.",
       "Sem esses cinco movimentos, “sistema de estoque” vira lista. Com eles, o relatório deixa de ser copiar coluna. Você vê o que entrou esta semana, o que saiu por pessoa e o que está parado num local.",
@@ -40,7 +40,7 @@ export const SISTEMA_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Time no celular, saldo ao vivo",
+    title: "O time vê o saldo ao vivo no celular?",
     paragraphs: [
       "O aplicativo para controle de estoque é a porta do sistema. Operator lê o QR e lança. Viewer consulta. Admin configura locais, usuários e itens. Todos no mesmo time. Preço por equipe, não por assento.",
       "Saldo ao vivo é o número depois do último movimento, não o fechamento de sexta. Ruptura aparece antes da frente de serviço parar. Item parado num canteiro aparece antes da compra emergencial.",
@@ -48,7 +48,7 @@ export const SISTEMA_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "O que o sistema de controle de estoque não faz",
+    title: "O que o sistema de controle de estoque não faz?",
     paragraphs: [
       "Não emite nota fiscal. Não substitui o caixa da loja. Não opera galpão de operador logístico. Se a dor é conferência, saldo por local e check-in de equipamento, o recorte é este.",
       "Também não inventa acurácia no primeiro dia. Acurácia sobe quando a retirada tem responsável e a entrada acontece na hora da entrega. O software guarda o hábito; não substitui o hábito.",
@@ -56,7 +56,7 @@ export const SISTEMA_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Como implantar o sistema sem parar a operação",
+    title: "Como implantar o sistema sem parar a operação?",
     paragraphs: [
       "Dias 1–3: locais reais e pessoas que movimentam. Não cadastre o universo. Dias 4–7: curva A, QR no que some, só entrada e saída. Dias 8–12: transferência e uma contagem curta. Dias 13–15: decida qual aba da planilha morre.",
       "Loja, oficina, canteiro e locação cabem no mesmo produto com locais diferentes. A money page de estoque para loja aprofunda o recorte de balcão. A de ferramentas aprofunda o empréstimo. Esta página é o pilar: sistema de controle de estoque online.",

@@ -48,6 +48,7 @@ export async function buildLlmsTxtMarkdown(): Promise<string> {
 - [Purple Stock vs planilha](/purple-stock-vs-planilha): quando sair do Excel.
 - [Bling vs Purple Stock](/compare/bling-vs-purple-stock): alternativa a Bling para locação e QR por unidade.
 - [ContaEstoque vs Purple Stock](/compare/contaestoque-vs-purple-stock): locação, maleta e palco.
+- [BoxHero vs Purple Stock](/compare/boxhero-vs-purple-stock): loja e SKU versus locação com QR por unidade.
 - [Indústrias](/industrias): audiovisual, eventos, telecom, odontológico, autopeças e almoxarifado de obra.
 - [Gerador de código de barras grátis](/codigo-de-barras-gratis): EAN-13, Code 128 e QR; imprimir lote em A4 ou térmica.
 
@@ -63,6 +64,7 @@ ${promptLinks}
 - [Purple Stock vs planilha](/purple-stock-vs-planilha): quando sair do Excel
 - [Bling vs Purple Stock](/compare/bling-vs-purple-stock): locação vs ERP de loja
 - [ContaEstoque vs Purple Stock](/compare/contaestoque-vs-purple-stock): locação vs app de loja
+- [BoxHero vs Purple Stock](/compare/boxhero-vs-purple-stock): locação vs quantidade do SKU
 - [Controle de Almoxarifado](/recursos/controle-de-almoxarifado): suprimentos e materiais
 
 ### Códigos e Rastreamento

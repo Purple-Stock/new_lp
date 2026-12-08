@@ -10,16 +10,24 @@ import {
   BLING_COMPARE_H1,
   BLING_COMPARE_ROWS,
   BLING_COMPARE_SECTIONS,
+  BOXHERO_COMPARE_FAQS,
+  BOXHERO_COMPARE_H1,
+  BOXHERO_COMPARE_ROWS,
+  BOXHERO_COMPARE_SECTIONS,
   CONTAESTOQUE_COMPARE_FAQS,
   CONTAESTOQUE_COMPARE_H1,
   CONTAESTOQUE_COMPARE_ROWS,
   CONTAESTOQUE_COMPARE_SECTIONS,
 } from "../lib/product-compare-pages";
+import { TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT } from "../lib/pricing";
 import {
   BARCODE_PRINT_PATH,
   BARCODE_TOOL_PAGE_DESCRIPTION,
   BLING_COMPARE_PAGE_TITLE,
   BLING_COMPARE_PATH,
+  BOXHERO_COMPARE_PAGE_DESCRIPTION,
+  BOXHERO_COMPARE_PAGE_TITLE,
+  BOXHERO_COMPARE_PATH,
   CONTAESTOQUE_COMPARE_PAGE_TITLE,
   CONTAESTOQUE_COMPARE_PATH,
 } from "../lib/seo-page-copy";
@@ -139,6 +147,61 @@ test("contaestoque compare copy is locação vs app de loja", () => {
   assert.match(blob, /QR/i);
   assert.match(blob, /check-in|maleta|palco/i);
   assert.doesNotMatch(blob.toLowerCase(), /nfc-e/);
+});
+
+test("boxhero compare page is a named money page in the sitemap", async () => {
+  assert.equal(BOXHERO_COMPARE_PATH, "/compare/boxhero-vs-purple-stock");
+  assertSerpTitle(BOXHERO_COMPARE_PAGE_TITLE);
+  assertSerpDescription(BOXHERO_COMPARE_PAGE_DESCRIPTION);
+  assert.match(BOXHERO_COMPARE_PAGE_TITLE, /BoxHero/i);
+  assert.match(BOXHERO_COMPARE_PAGE_DESCRIPTION, /BoxHero/i);
+  assert.ok(
+    BOXHERO_COMPARE_PAGE_DESCRIPTION.includes(
+      TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT
+    )
+  );
+
+  const urls = (
+    await buildPagesSitemapEntries("https://www.purplestock.com.br")
+  ).map((entry) => entry.url);
+  assert.ok(
+    urls.includes(`https://www.purplestock.com.br${BOXHERO_COMPARE_PATH}`)
+  );
+});
+
+test("boxhero compare copy is loja/SKU vs unidade com check-in", () => {
+  const blob = blobOf(BOXHERO_COMPARE_SECTIONS, BOXHERO_COMPARE_FAQS);
+  const wordCount = countCopyWords(blob);
+  assert.ok(wordCount >= 600, `boxhero words=${wordCount}`);
+  assert.match(BOXHERO_COMPARE_H1, /BoxHero/i);
+  assert.equal(BOXHERO_COMPARE_ROWS.length, 8);
+  assert.match(blob, /QR/i);
+  assert.match(blob, /check-in/i);
+  assert.match(blob, /SKU|quantidade/i);
+  assert.match(blob, /locação|locadora/i);
+  assert.ok(blob.includes(TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT));
+  assert.doesNotMatch(blob.toLowerCase(), /nfc-e/);
+  assert.doesNotMatch(blob.toLowerCase(), /pdv/);
+  assert.doesNotMatch(blob.toLowerCase(), /wms de galpão|wms de galpao/);
+  assert.doesNotMatch(blob.toLowerCase(), /cyrela|rodz|plaza premium/);
+  assert.doesNotMatch(blob, /US\$|\$24|\$30/);
+  assert.doesNotMatch(blob, /30 dias/);
+});
+
+test("boxhero compare route uses ProductMoneyPage and stays off the navbar", () => {
+  const page = readFileSync(
+    join(process.cwd(), "app/compare/boxhero-vs-purple-stock/page.tsx"),
+    "utf8"
+  );
+  const llms = readFileSync(join(process.cwd(), "lib/llms-txt.ts"), "utf8");
+  const navbar = readFileSync(
+    join(process.cwd(), "components/navbar.tsx"),
+    "utf8"
+  );
+  assert.match(page, /ProductMoneyPage/);
+  assert.match(page, /BOXHERO_COMPARE/);
+  assert.match(llms, /boxhero-vs-purple-stock/);
+  assert.doesNotMatch(navbar, /boxhero/i);
 });
 
 test("glossary-style posts link the magnet and carry a formula or GS1 rule", async () => {

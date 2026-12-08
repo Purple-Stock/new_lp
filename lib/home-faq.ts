@@ -1,3 +1,4 @@
+import { GEO_PROMPT_PAGES } from "@/lib/geo-prompt-pages";
 import {
   formatTeamPlanPriceFaqPt,
   TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT,
@@ -5,6 +6,29 @@ import {
 } from "@/lib/pricing";
 
 export type HomeFaqItem = { q: string; a: string };
+
+const GEO_HOME_FAQ_ANSWERS: Record<string, string> = {
+  "melhor-sistema-estoque-locadora":
+    "O recorte certo trata cada peça como unidade que volta: QR na maleta, responsável na saída e check-in na volta. Purple Stock cobre isso no celular.",
+  "check-in-checkout-equipamentos-evento":
+    "Check-out associa pessoa e job; check-in confere a maleta no palco, na van e no depósito. O QR no celular fecha o ciclo no mesmo dia.",
+  "almoxarifado-obra-qr-code":
+    "Cole o QR na ferramenta e no volume. A retirada no canteiro leva nome. Material consome; ferramenta volta. O saldo deixa de ser palpite no grupo.",
+  "purple-stock-ou-planilha-locacao":
+    "Planilha segura um usuário. No segundo local ou no item que circula, o Excel vira versão divergente. QR por unidade e check-in no celular passam a valer.",
+  "erp-ou-sistema-estoque-qr":
+    "ERP cobre pedido e financeiro. Sistema de estoque com QR cobre a peça que sai e volta. Os dois convivem; o erro é forçar quantidade de SKU a virar serial.",
+  "app-estoque-produtora-audiovisual":
+    "Câmera, lente e rádio saem com responsável e voltam com conferência. O app lê o QR no set e fecha o check-in na casa.",
+};
+
+const GEO_HOME_FAQS: HomeFaqItem[] = GEO_PROMPT_PAGES.map((page) => {
+  const answer = GEO_HOME_FAQ_ANSWERS[page.slug];
+  if (!answer) {
+    throw new Error(`missing home FAQ answer for slug ${page.slug}`);
+  }
+  return { q: page.h1, a: answer };
+});
 
 export const HOME_FAQ_PT: HomeFaqItem[] = [
   {
@@ -31,4 +55,5 @@ export const HOME_FAQ_PT: HomeFaqItem[] = [
     q: "Quanto custa para começar?",
     a: formatTeamPlanPriceFaqPt(),
   },
+  ...GEO_HOME_FAQS,
 ];

@@ -20,6 +20,9 @@ const EXPECTED_SLUGS = [
   "purple-stock-ou-planilha-locacao",
   "erp-ou-sistema-estoque-qr",
   "app-estoque-produtora-audiovisual",
+  "melhor-sistema-estoque-qr-code",
+  "controlar-estoque-qr-code-celular",
+  "sair-da-planilha-estoque",
 ] as const;
 
 function blobOf(page: (typeof GEO_PROMPT_PAGES)[number]): string {
@@ -54,7 +57,7 @@ function assertSerpDescription(description: string) {
   );
 }
 
-test("GEO prompt catalog has six buyer-question pages", () => {
+test("GEO prompt catalog has nine buyer-question pages", () => {
   assert.deepEqual(
     GEO_PROMPT_PAGES.map((page) => page.slug),
     [...EXPECTED_SLUGS]
@@ -135,6 +138,18 @@ test("GEO prompt H1s match the buyer questions", () => {
   assert.equal(
     bySlug["app-estoque-produtora-audiovisual"].h1,
     "Qual app de estoque serve para produtora audiovisual?"
+  );
+  assert.equal(
+    bySlug["melhor-sistema-estoque-qr-code"].h1,
+    "Qual o melhor sistema de controle de estoque com QR Code?"
+  );
+  assert.equal(
+    bySlug["controlar-estoque-qr-code-celular"].h1,
+    "Como controlar estoque com QR Code pelo celular?"
+  );
+  assert.equal(
+    bySlug["sair-da-planilha-estoque"].h1,
+    "Como sair da planilha para controle digital no estoque?"
   );
 });
 

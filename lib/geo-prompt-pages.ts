@@ -12,6 +12,11 @@ import {
   LOCADORA_PROMPT_PAGE,
   PRODUTORA_PROMPT_PAGE,
 } from "@/lib/geo-prompt-locadora";
+import {
+  QR_CELULAR_PROMPT_PAGE,
+  QR_MELHOR_PROMPT_PAGE,
+  SAIR_PLANILHA_PROMPT_PAGE,
+} from "@/lib/geo-prompt-murmur";
 import { OBRA_PROMPT_PAGE } from "@/lib/geo-prompt-obra";
 import type { GeoPromptPage } from "@/lib/geo-prompt-types";
 
@@ -27,6 +32,9 @@ export const GEO_PROMPT_PAGES: GeoPromptPage[] = [
   PLANILHA_PROMPT_PAGE,
   ERP_PROMPT_PAGE,
   PRODUTORA_PROMPT_PAGE,
+  QR_MELHOR_PROMPT_PAGE,
+  QR_CELULAR_PROMPT_PAGE,
+  SAIR_PLANILHA_PROMPT_PAGE,
 ];
 
 export const GEO_PROMPT_SLUGS = GEO_PROMPT_PAGES.map((page) => page.slug);

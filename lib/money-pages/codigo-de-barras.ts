@@ -16,7 +16,7 @@ export const CODIGO_BARRAS_LEDE = `Controle de estoque com código de barras é 
 
 export const CODIGO_BARRAS_SECTIONS: MoneyPageSection[] = [
   {
-    title: "O que é controle de estoque com código de barras",
+    title: "O que é controle de estoque com código de barras?",
     paragraphs: [
       "Quem busca controle de estoque com código de barras quer parar de digitar SKU. O item entra, sai, muda de local ou é contado — e a leitura confirma o que a mão pegou, sem recado no grupo.",
       "No Purple Stock o fluxo é um só: você cadastra o item, cola a etiqueta e a operação vira leitura + quantidade + responsável + local. Cada movimento entra no histórico. O saldo que o time vê é o saldo da prateleira, não a última célula editada.",
@@ -24,7 +24,7 @@ export const CODIGO_BARRAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Cadastro, etiqueta e leitura na entrada e na saída",
+    title: "Como cadastro, etiqueta e leitura entram na entrada e na saída?",
     paragraphs: [
       "Comece pelo cadastro estável: nome, SKU, unidade e local. Sem SKU único, a etiqueta vira enfeite. Com SKU único, a leitura na entrega registra a entrada; a leitura na retirada registra a saída.",
       "A etiqueta fica no item, na caixa ou no endereço — o que a operação realmente pega. Ferramenta cara no corpo da peça. Caixa de parafuso na face que aparece na prateleira. Kit de campo na maleta. O critério é: a pessoa lê o que está nas mãos, não o que está no escritório.",
@@ -32,7 +32,7 @@ export const CODIGO_BARRAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "QR e código de barras no mesmo item",
+    title: "QR e código de barras cabem no mesmo item?",
     paragraphs: [
       "Muita PME mistura o código que veio do fornecedor com um identificador interno. Os dois cabem no mesmo cadastro. O que importa é o item ter um código estável e um local.",
       "Código de barras resolve leitura rápida de SKU. QR Code carrega o atalho para a ficha, o check-in de equipamento e o endereço. No celular, a câmera lê os dois. Você não precisa escolher um padrão no dia um e jogar o outro fora.",
@@ -40,7 +40,7 @@ export const CODIGO_BARRAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Câmera do celular, sem coletor dedicado",
+    title: "Dá para usar a câmera do celular, sem coletor dedicado?",
     paragraphs: [
       "A leitura usa a câmera do telefone. Coletor dedicado só entra se a operação já tiver um e quiser manter. Para PME, o celular cobre cadastro, conferência e inventário cíclico no endereço.",
       "Inventário deixa de ser lista impressa. O encarregado lê o código no local e confirma a quantidade. Divergência aparece no mesmo dia, com nome de quem conferiu. Isso vale para almoxarifado, oficina, canteiro e estoque de trás da loja.",
@@ -48,7 +48,7 @@ export const CODIGO_BARRAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Para quem esse controle serve",
+    title: "Para quem esse controle serve?",
     paragraphs: [
       "Serve para PME brasileira com estoque físico: loja com depósito, construtora com almoxarifado, oficina, locadora de equipamento, clínica, autopeças e operação que hoje anota no caderno ou na planilha.",
       "O recorte é estoque e check-in. Nota fiscal e caixa de frente de loja ficam no sistema que você já usa. O Purple Stock começa quando o item precisa de saldo por local e de responsável na retirada.",
@@ -56,7 +56,7 @@ export const CODIGO_BARRAS_SECTIONS: MoneyPageSection[] = [
     ],
   },
   {
-    title: "Como implantar o código de barras em uma semana",
+    title: "Como implantar o código de barras em uma semana?",
     paragraphs: [
       "Dias 1–2: liste locais reais e as pessoas que movimentam. Crie o time. Defina SKU e o que vai na etiqueta.",
       "Dias 3–5: cadastre a curva A, imprima as etiquetas e cole no físico. Treine entrada da entrega e saída com responsável. Nada de inventário geral no dia um.",

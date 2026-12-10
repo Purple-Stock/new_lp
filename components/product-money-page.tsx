@@ -32,6 +32,12 @@ type ProductMoneyPageProps = {
   schemaName: string;
   schemaDescription: string;
   breadcrumbName: string;
+  criterionLabel?: string;
+  faqTitle?: string;
+  footerTitle?: string;
+  footerBody?: string;
+  primaryLabel?: string;
+  secondaryLabel?: string;
 };
 
 export function ProductMoneyPage({
@@ -50,6 +56,12 @@ export function ProductMoneyPage({
   schemaName,
   schemaDescription,
   breadcrumbName,
+  criterionLabel = "Critério",
+  faqTitle = "Perguntas frequentes",
+  footerTitle = "Teste 7 dias na sua operação",
+  footerBody = `${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe, sem fidelidade. Comece pelo que some ou pelo que precisa voltar com responsável.`,
+  primaryLabel,
+  secondaryLabel,
 }: ProductMoneyPageProps) {
   const graph = buildSoftwareLandingGraph({
     path,
@@ -73,6 +85,8 @@ export function ProductMoneyPage({
           <ProductMoneyCta
             queryCluster={queryCluster}
             whatsappText={whatsappText}
+            primaryLabel={primaryLabel}
+            secondaryLabel={secondaryLabel}
           />
           <p className="mt-4 text-sm text-white/80">
             {relatedLinks.map((link, index) => (
@@ -110,7 +124,7 @@ export function ProductMoneyPage({
             <table className="mt-6 min-w-full divide-y divide-gray-200 text-left text-sm">
               <thead>
                 <tr className="text-gray-600">
-                  <th className="py-3 pr-4">Critério</th>
+                  <th className="py-3 pr-4">{criterionLabel}</th>
                   <th className="py-3 pr-4">{compareLeftLabel}</th>
                   <th className="py-3">{compareRightLabel}</th>
                 </tr>
@@ -131,9 +145,7 @@ export function ProductMoneyPage({
         ) : null}
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold text-gray-900">
-            Perguntas frequentes
-          </h2>
+          <h2 className="text-2xl font-bold text-gray-900">{faqTitle}</h2>
           <div className="mt-6 space-y-4">
             {faqs.map((faq) => (
               <article
@@ -151,15 +163,14 @@ export function ProductMoneyPage({
       <section className="bg-gradient-to-r from-purple-600 to-indigo-600 py-14">
         <div className="mx-auto max-w-3xl px-4 text-center sm:px-6">
           <h2 className="text-2xl font-bold text-white md:text-3xl">
-            Teste 7 dias na sua operação
+            {footerTitle}
           </h2>
-          <p className="mt-4 text-white/90">
-            {TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe, sem fidelidade.
-            Comece pelo que some ou pelo que precisa voltar com responsável.
-          </p>
+          <p className="mt-4 text-white/90">{footerBody}</p>
           <ProductMoneyCta
             queryCluster={queryCluster}
             whatsappText={whatsappText}
+            primaryLabel={primaryLabel}
+            secondaryLabel={secondaryLabel}
             pageSection="money_footer"
           />
         </div>

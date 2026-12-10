@@ -198,8 +198,8 @@ test("boxhero compare route uses ProductMoneyPage and stays off the navbar", () 
     join(process.cwd(), "components/navbar.tsx"),
     "utf8"
   );
-  assert.match(page, /ProductMoneyPage/);
-  assert.match(page, /BOXHERO_COMPARE/);
+  assert.match(page, /LocalizedComparePage/);
+  assert.match(page, /competitor="boxhero"/);
   assert.match(llms, /boxhero-vs-purple-stock/);
   assert.doesNotMatch(navbar, /boxhero/i);
 });

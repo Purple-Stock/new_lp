@@ -380,9 +380,9 @@ export function Footer() {
               <span className="text-[11px] font-medium tracking-[0.04em] text-slate-600">
                 Purple Stock
               </span>
-              <span className="text-[9px] text-slate-400">v2.0</span>
+              <span className="text-[9px] text-slate-600">v2.0</span>
             </div>
-            <span className="text-[10px] text-slate-500">
+            <span className="text-[10px] text-slate-600">
               {language === "pt"
                 ? "Operação, produto e atendimento a partir de São Paulo, Brasil"
                 : language === "en"

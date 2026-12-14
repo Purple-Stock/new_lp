@@ -155,7 +155,7 @@ export function DesktopLanding({
       </div>
       <Navbar />
 
-      <div className="relative z-[1] mx-auto w-full max-w-4xl px-4 pt-24 pb-8 md:max-w-5xl md:px-10 md:pt-24">
+      <main className="relative z-[1] mx-auto w-full max-w-4xl px-4 pt-24 pb-8 md:max-w-5xl md:px-10 md:pt-24">
         <div className="relative flex flex-col gap-8">
           <div className="ps-panel relative flex flex-col overflow-visible md:overflow-hidden">
             <DesktopLandingWindowChrome
@@ -239,7 +239,7 @@ export function DesktopLanding({
             </div>
           </div>
         </div>
-      </div>
+      </main>
       {beforeFooter}
       <div className="relative z-[1]">
         <Footer />

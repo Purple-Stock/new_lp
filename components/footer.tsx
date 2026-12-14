@@ -158,7 +158,7 @@ export function Footer() {
               <span className="text-[12px] font-semibold tracking-[0.08em] text-slate-600">
                 Purple Stock
               </span>
-              <span className="text-[10px] font-medium text-slate-400">
+              <span className="text-[10px] font-medium text-slate-600">
                 {language === "pt"
                   ? "info"
                   : language === "fr"
@@ -169,7 +169,7 @@ export function Footer() {
 
             <div className="flex items-center gap-1.5">
               <div className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_4px_rgba(16,185,129,0.5)]" />
-              <span className="text-[10px] font-medium text-emerald-600">
+              <span className="text-[10px] font-medium text-emerald-700">
                 {language === "pt"
                   ? "Online"
                   : language === "fr"
@@ -231,7 +231,7 @@ export function Footer() {
               </div>
 
               <div>
-                <h3 className="mb-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-slate-400">
+                <h3 className="mb-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-slate-600">
                   {t.purpleStock}
                 </h3>
                 <ul className="space-y-2.5">
@@ -250,7 +250,7 @@ export function Footer() {
               </div>
 
               <div>
-                <h3 className="mb-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-slate-400">
+                <h3 className="mb-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-slate-600">
                   {t.resources}
                 </h3>
                 <ul className="space-y-2.5">
@@ -269,7 +269,7 @@ export function Footer() {
               </div>
 
               <div>
-                <h3 className="mb-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-slate-400">
+                <h3 className="mb-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-slate-600">
                   {language === "pt"
                     ? "Contato"
                     : language === "en"

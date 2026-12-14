@@ -38,38 +38,44 @@ export function DesktopLandingWindowChrome({
     <>
       <div className="main-box-header ps-panel-chrome relative flex flex-shrink-0 items-center justify-between px-4 py-2.5 sm:px-5">
         <div className="flex items-center gap-2">
-          <div className="flex items-center gap-[6px] group">
+          <div className="flex items-center gap-[6px]">
             <button
               type="button"
-              className="relative h-[12px] w-[12px] rounded-full bg-gradient-to-b from-[#ff5f57] to-[#e0443e] shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.12),0_1px_1px_rgba(0,0,0,0.06)] transition-all hover:from-[#ff6b63] hover:to-[#e34a42] group-hover:scale-105"
+              className="group/dot relative flex h-6 w-6 items-center justify-center rounded-full"
               onClick={onReload}
               aria-label="Reload page"
               title="Reload page"
             >
-              <span className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity text-[8px] text-[#4d0000] font-bold">
-                ↻
+              <span className="flex h-[12px] w-[12px] items-center justify-center rounded-full bg-gradient-to-b from-[#ff5f57] to-[#e0443e] shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.12),0_1px_1px_rgba(0,0,0,0.06)] transition-all group-hover/dot:scale-105 group-hover/dot:from-[#ff6b63] group-hover/dot:to-[#e34a42]">
+                <span className="text-[8px] font-bold text-[#4d0000] opacity-0 transition-opacity group-hover/dot:opacity-100">
+                  ↻
+                </span>
               </span>
             </button>
             <button
               type="button"
-              className="relative h-[12px] w-[12px] rounded-full bg-gradient-to-b from-[#ffbd2e] to-[#e5a319] shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.12),0_1px_1px_rgba(0,0,0,0.06)] transition-all hover:from-[#ffc940] hover:to-[#e5ae25] group-hover:scale-105"
+              className="group/dot relative flex h-6 w-6 items-center justify-center rounded-full"
               onClick={onScrollTop}
               aria-label="Scroll to top"
               title="Scroll to top"
             >
-              <span className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity text-[8px] text-[#4d3800] font-bold">
-                −
+              <span className="flex h-[12px] w-[12px] items-center justify-center rounded-full bg-gradient-to-b from-[#ffbd2e] to-[#e5a319] shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.12),0_1px_1px_rgba(0,0,0,0.06)] transition-all group-hover/dot:scale-105 group-hover/dot:from-[#ffc940] group-hover/dot:to-[#e5ae25]">
+                <span className="text-[8px] font-bold text-[#4d3800] opacity-0 transition-opacity group-hover/dot:opacity-100">
+                  −
+                </span>
               </span>
             </button>
             <button
               type="button"
-              className="relative h-[12px] w-[12px] rounded-full bg-gradient-to-b from-[#28c840] to-[#1aab2c] shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.12),0_1px_1px_rgba(0,0,0,0.06)] transition-all hover:from-[#34d44c] hover:to-[#26b738] group-hover:scale-105"
+              className="group/dot relative flex h-6 w-6 items-center justify-center rounded-full"
               onClick={onOpenApp}
               aria-label="Open Purple Stock app"
               title="Open Purple Stock app"
             >
-              <span className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity text-[6px] text-[#003d00]">
-                ⤢
+              <span className="flex h-[12px] w-[12px] items-center justify-center rounded-full bg-gradient-to-b from-[#28c840] to-[#1aab2c] shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.12),0_1px_1px_rgba(0,0,0,0.06)] transition-all group-hover/dot:scale-105 group-hover/dot:from-[#34d44c] group-hover/dot:to-[#26b738]">
+                <span className="text-[6px] text-[#003d00] opacity-0 transition-opacity group-hover/dot:opacity-100">
+                  ⤢
+                </span>
               </span>
             </button>
           </div>
@@ -87,17 +93,17 @@ export function DesktopLandingWindowChrome({
           <span className="text-[12px] font-semibold text-slate-600 tracking-wide">
             Purple Stock OS
           </span>
-          <span className="text-[10px] text-slate-400 font-medium">v2.0</span>
+          <span className="text-[10px] text-slate-600 font-medium">v2.0</span>
         </div>
 
         <div className="flex items-center gap-3">
           <div className="hidden sm:flex items-center gap-1.5">
             <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_4px_rgba(16,185,129,0.5)]" />
-            <span className="text-[10px] text-emerald-600 font-medium">
+            <span className="text-[10px] text-emerald-700 font-medium">
               {onlineLabel}
             </span>
           </div>
-          <span className="text-[11px] text-slate-400 font-medium hidden md:block">
+          <span className="text-[11px] text-slate-600 font-medium hidden md:block">
             {workspaceLabel}
           </span>
         </div>

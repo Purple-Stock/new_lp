@@ -68,7 +68,7 @@ export function DesktopLandingHero({
               Para{" "}
               <span
                 key={rotatingSectorLabel}
-                className="font-semibold text-brand-ui-primary transition-opacity duration-300"
+                className="font-semibold text-brand-ui-strong transition-opacity duration-300"
               >
                 {rotatingSectorLabel}
               </span>
@@ -81,7 +81,7 @@ export function DesktopLandingHero({
               For{" "}
               <span
                 key={rotatingSectorLabel}
-                className="font-semibold text-brand-ui-primary transition-opacity duration-300"
+                className="font-semibold text-brand-ui-strong transition-opacity duration-300"
               >
                 {rotatingSectorLabel}
               </span>
@@ -93,7 +93,7 @@ export function DesktopLandingHero({
               Pour{" "}
               <span
                 key={rotatingSectorLabel}
-                className="font-semibold text-brand-ui-primary transition-opacity duration-300"
+                className="font-semibold text-brand-ui-strong transition-opacity duration-300"
               >
                 {rotatingSectorLabel}
               </span>
@@ -219,7 +219,16 @@ export function DesktopLandingHero({
                   fetchPriority="high"
                 />
                 <DialogTrigger asChild>
-                  <button className="absolute inset-0 flex items-center justify-center group cursor-pointer rounded-2xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-brand-ui-primary/40 focus:ring-offset-2">
+                  <button
+                    type="button"
+                    aria-label={pick(
+                      language,
+                      "Abrir demonstração em vídeo",
+                      "Open video demo",
+                      "Ouvrir la démonstration vidéo"
+                    )}
+                    className="absolute inset-0 flex items-center justify-center group cursor-pointer rounded-2xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-brand-ui-primary/40 focus:ring-offset-2"
+                  >
                     <div className="flex h-16 w-16 items-center justify-center rounded-full border border-brand-border-soft bg-white/95 text-brand-ui-primary shadow-[0_4px_12px_rgba(10,10,10,0.08)] transition-all duration-300 group-hover:scale-105 group-hover:shadow-[0_4px_12px_rgba(139,92,246,0.25)]">
                       <div className="ml-1 h-0 w-0 border-b-[12px] border-l-[20px] border-t-[12px] border-b-transparent border-l-brand-ui-primary border-t-transparent" />
                     </div>

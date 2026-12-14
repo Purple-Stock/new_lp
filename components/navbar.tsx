@@ -405,10 +405,10 @@ export function Navbar() {
             className="flex min-h-10 min-w-10 items-center gap-1 rounded-[3px] px-2 py-1 hover:bg-white/10 transition-colors"
             aria-label={
               language === "pt"
-                ? "Trocar idioma da interface"
+                ? "PT — trocar idioma da interface"
                 : language === "fr"
-                  ? "Changer la langue de l'interface"
-                  : "Change interface language"
+                  ? "FR — changer la langue de l'interface"
+                  : "EN — change interface language"
             }
             onClick={() => {
               if (language === "pt") setLanguage("en");

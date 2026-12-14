@@ -13,6 +13,7 @@ module.exports = {
           violet: "#9333e9",
           "violet-deep": "#7928ca",
           "ui-primary": "#8b5cf6",
+          "ui-strong": "#6d28d9",
           ink: "#0a0a0a",
           "muted-ink": "#737373",
           "link-blue": "#1f5c99",

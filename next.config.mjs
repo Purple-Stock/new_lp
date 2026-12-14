@@ -19,6 +19,7 @@ const nextConfig = {
   },
   outputFileTracingRoot: new URL(".", import.meta.url).pathname,
   experimental: {
+    inlineCss: true,
     webpackBuildWorker: true,
     parallelServerBuildTraces: true,
     parallelServerCompiles: true,

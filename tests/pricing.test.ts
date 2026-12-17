@@ -17,4 +17,5 @@ test("FAQ price copy mentions R$ 99 and 7-day trial", () => {
   assert.match(faq, /7 dias/);
   assert.match(faq, /equipe/);
   assert.doesNotMatch(faq, /\/time/);
+  assert.doesNotMatch(faq, /R\$\s*59/);
 });

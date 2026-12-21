@@ -22,10 +22,10 @@ export const HOME_PAGE_H1_PT =
   "Sistema de estoque com QR Code: pare de errar o saldo";
 
 export const BARCODE_TOOL_PAGE_TITLE =
-  "Gerador de código de barras grátis | EAN e QR";
+  "Gerador de código de barras grátis | EAN, QR, A4";
 
 export const BARCODE_TOOL_PAGE_DESCRIPTION =
-  "Gere e imprima código de barras grátis: EAN-13, Code 128 e QR. Folha A4 ou térmica, CSV em lote. Teste 7 dias no estoque Purple.";
+  "Gerador de código de barras grátis online. Crie EAN-13, Code 128 e QR, baixe PNG e imprima etiquetas A4 ou térmicas em lote pelo navegador.";
 
 export const BARCODE_TOOL_PATH = "/codigo-de-barras-gratis";
 
@@ -51,9 +51,9 @@ export const GLOSSARIO_PAGE_DESCRIPTION = `Glossário de estoque e almoxarifado 
 export const APLICATIVO_DE_ESTOQUE_PATH = "/recursos/aplicativo-de-estoque";
 
 export const APLICATIVO_DE_ESTOQUE_PAGE_TITLE =
-  "Aplicativo para Controle de Estoque com QR";
+  "Aplicativo para Controle de Estoque com QR Code";
 
-export const APLICATIVO_DE_ESTOQUE_PAGE_DESCRIPTION = `Aplicativo para controle de estoque no celular: QR Code, entrada, saída e saldo por local. ${TEAM_PLAN_TRIAL_DAYS} dias grátis, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
+export const APLICATIVO_DE_ESTOQUE_PAGE_DESCRIPTION = `Acompanhe o estoque no celular com o Purple Stock: QR Code, entrada, saída e saldo por local. Teste ${TEAM_PLAN_TRIAL_DAYS} dias grátis, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
 
 export const VS_PLANILHA_PATH = "/purple-stock-vs-planilha";
 
@@ -101,7 +101,7 @@ export const CONTROLE_CODIGO_BARRAS_PATH =
 export const CONTROLE_CODIGO_BARRAS_PAGE_TITLE =
   "Controle de Estoque com Código de Barras";
 
-export const CONTROLE_CODIGO_BARRAS_PAGE_DESCRIPTION = `Controle de estoque com código de barras no celular: cadastro, etiqueta e leitura na entrada e saída. ${TEAM_PLAN_TRIAL_DAYS} dias grátis, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
+export const CONTROLE_CODIGO_BARRAS_PAGE_DESCRIPTION = `Controle de estoque com código de barras e QR no celular. Registre entradas, saídas e saldo por local. Teste ${TEAM_PLAN_TRIAL_DAYS} dias grátis, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
 
 export const CONTROLE_FERRAMENTAS_PATH = "/recursos/controle-de-ferramentas";
 

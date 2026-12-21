@@ -29,3 +29,14 @@ test("PT barcode SEO copy leads with formats and trial, not no-signup", () => {
   assert.match(copy.longTailBody, /GS1|GTIN/i);
   assert.match(copy.ctaBody, /equipe/);
 });
+
+test("PT barcode FAQ describes printing sequential labels from a list", () => {
+  const copy = getBarcodeToolSeoCopy("pt");
+  const sequentialFaq = copy.faqItems.find((item) =>
+    /sequenciais/i.test(item.question)
+  );
+  assert.ok(sequentialFaq);
+  assert.match(sequentialFaq.answer, /planilha/i);
+  assert.match(sequentialFaq.answer, /CSV/i);
+  assert.match(sequentialFaq.answer, /Code 128/i);
+});

@@ -185,6 +185,11 @@ test("barcode SEO footer sends generator traffic to money pages, not the blog", 
   );
   assert.match(footer, /APLICATIVO_DE_ESTOQUE_PATH/);
   assert.match(footer, /VS_PLANILHA_PATH/);
+  assert.match(footer, /href="\/industrias\/construction"/);
+  assert.match(footer, /href="\/industrias\/audiovisual"/);
+  assert.ok(
+    footer.indexOf("{copy.ctaTitle}") < footer.indexOf("{copy.faqTitle}")
+  );
   assert.doesNotMatch(footer, /\/blog\/aplicativo-para-controle-de-estoque/);
 });
 

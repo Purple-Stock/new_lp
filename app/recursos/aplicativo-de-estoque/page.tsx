@@ -30,6 +30,9 @@ export default function AplicativoDeEstoquePage() {
           href: SISTEMA_CONTROLE_ESTOQUE_PATH,
           label: "sistema online",
         },
+        { href: "/industrias/construction", label: "almoxarifado de obra" },
+        { href: "/industrias/audiovisual", label: "equipamentos audiovisuais" },
+        { href: "/industrias/events", label: "equipamentos para eventos" },
         {
           href: "/blog/aplicativo-para-controle-de-estoque",
           label: "guia de escolha",

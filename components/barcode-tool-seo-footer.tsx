@@ -69,27 +69,6 @@ export function BarcodeToolSeoFooter({ copy }: BarcodeToolSeoFooterProps) {
           </p>
         </div>
 
-        <div className="text-left">
-          <h2 className="ps-display mb-4 text-xl font-semibold text-brand-ink md:text-2xl">
-            {copy.faqTitle}
-          </h2>
-          <dl className="space-y-4">
-            {copy.faqItems.map((item) => (
-              <div
-                key={item.question}
-                className="rounded-xl border border-brand-border-soft bg-white p-4"
-              >
-                <dt className="text-sm font-semibold text-brand-ink md:text-base">
-                  {item.question}
-                </dt>
-                <dd className="mt-2 text-sm leading-relaxed text-slate-600">
-                  {item.answer}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-
         <div className="rounded-2xl border border-brand-border-soft bg-brand-ui-primary/5 p-6 text-center">
           <h2 className="ps-display mb-2 text-xl font-semibold text-brand-ink md:text-2xl">
             {copy.ctaTitle}
@@ -123,18 +102,6 @@ export function BarcodeToolSeoFooter({ copy }: BarcodeToolSeoFooterProps) {
               {copy.pricingLabel}
             </Link>
             <Link
-              href="/blog/codigo-de-barras-no-estoque-como-implementar"
-              className="rounded-full border border-brand-border-soft bg-white px-4 py-2 text-brand-ui-primary transition hover:border-brand-ui-primary"
-            >
-              {copy.implementLabel}
-            </Link>
-            <Link
-              href="/blog/checklist-codigo-barras-pme"
-              className="rounded-full border border-brand-border-soft bg-white px-4 py-2 text-brand-ui-primary transition hover:border-brand-ui-primary"
-            >
-              {copy.checklistLabel}
-            </Link>
-            <Link
               href={CONTROLE_CODIGO_BARRAS_PATH}
               className="rounded-full border border-brand-border-soft bg-white px-4 py-2 text-brand-ui-primary transition hover:border-brand-ui-primary"
             >
@@ -152,7 +119,52 @@ export function BarcodeToolSeoFooter({ copy }: BarcodeToolSeoFooterProps) {
             >
               {copy.vsPlanilhaLabel}
             </Link>
+            <Link
+              href="/industrias/construction"
+              className="rounded-full border border-brand-border-soft bg-white px-4 py-2 text-brand-ui-primary transition hover:border-brand-ui-primary"
+            >
+              {copy.constructionLabel}
+            </Link>
+            <Link
+              href="/industrias/audiovisual"
+              className="rounded-full border border-brand-border-soft bg-white px-4 py-2 text-brand-ui-primary transition hover:border-brand-ui-primary"
+            >
+              {copy.equipmentLabel}
+            </Link>
+            <Link
+              href="/blog/codigo-de-barras-no-estoque-como-implementar"
+              className="rounded-full border border-brand-border-soft bg-white px-4 py-2 text-brand-ui-primary transition hover:border-brand-ui-primary"
+            >
+              {copy.implementLabel}
+            </Link>
+            <Link
+              href="/blog/checklist-codigo-barras-pme"
+              className="rounded-full border border-brand-border-soft bg-white px-4 py-2 text-brand-ui-primary transition hover:border-brand-ui-primary"
+            >
+              {copy.checklistLabel}
+            </Link>
           </div>
+        </div>
+
+        <div className="text-left">
+          <h2 className="ps-display mb-4 text-xl font-semibold text-brand-ink md:text-2xl">
+            {copy.faqTitle}
+          </h2>
+          <dl className="space-y-4">
+            {copy.faqItems.map((item) => (
+              <div
+                key={item.question}
+                className="rounded-xl border border-brand-border-soft bg-white p-4"
+              >
+                <dt className="text-sm font-semibold text-brand-ink md:text-base">
+                  {item.question}
+                </dt>
+                <dd className="mt-2 text-sm leading-relaxed text-slate-600">
+                  {item.answer}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </div>
     </section>

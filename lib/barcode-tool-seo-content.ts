@@ -45,6 +45,8 @@ export type BarcodeToolSeoCopy = {
   inventoryAppLabel: string;
   vsPlanilhaLabel: string;
   barcodeStockLabel: string;
+  constructionLabel: string;
+  equipmentLabel: string;
 };
 
 const PT: BarcodeToolSeoCopy = {
@@ -60,11 +62,11 @@ const PT: BarcodeToolSeoCopy = {
   definitionBody: BARCODE_WHAT_IS_BODY,
   howToTitle: "Como usar o gerador de código de barras grátis",
   howToBody:
-    "Escolha o formato (EAN-13, Code 128 ou QR), digite o valor e baixe em PNG. Para lote, cole o CSV (sku, nome), escolha folha A4 ou térmica e imprima. Depois, teste o Purple Stock 7 dias com essas etiquetas.",
+    "Escolha EAN-13, Code 128 ou QR Code, digite o valor e gere a imagem em PNG. Para imprimir vários códigos de barras, cole uma lista de SKUs no campo de CSV (sku, nome), escolha a folha A4 ou a etiqueta térmica e imprima pelo navegador.",
   formatCards: [
     {
-      title: "EAN-13 grátis",
-      body: "Padrão de varejo para produtos. Use 12 dígitos e complete o verificador se precisar. Ideal para etiquetas de prateleira e PDV.",
+      title: "Gerador de código EAN-13 grátis",
+      body: "Digite 12 dígitos para calcular o dígito verificador ou informe o EAN-13 completo. Baixe o código de barras em PNG para imprimir na etiqueta.",
     },
     {
       title: "Gerador Code 128",
@@ -106,6 +108,11 @@ const PT: BarcodeToolSeoCopy = {
         "Sim. Há formatos Code 128 e QR Code além de EAN-13. Escolha o tipo, digite o valor e baixe a imagem.",
     },
     {
+      question: "Como imprimir códigos de barras sequenciais grátis?",
+      answer:
+        "Monte uma sequência de SKUs em uma planilha, como ITEM-001, ITEM-002 e ITEM-003. Cole a lista no campo de CSV do gerador e imprima o lote em Code 128. Cada linha se torna uma etiqueta.",
+    },
+    {
       question: "Consigo imprimir em folha A4 e em térmica Zebra?",
       answer:
         "Sim. Cole um CSV ou Excel (sku, nome), escolha A4 2×7, A4 3×8 ou térmica 60×40 e imprima o lote no navegador. A folha sai na mesma página do gerador.",
@@ -119,7 +126,9 @@ const PT: BarcodeToolSeoCopy = {
   checklistLabel: "Checklist para PME",
   inventoryAppLabel: "App de controle de estoque",
   vsPlanilhaLabel: "Planilha vs sistema",
-  barcodeStockLabel: "Controle com código de barras",
+  barcodeStockLabel: "Controle de estoque com código de barras",
+  constructionLabel: "Controle de almoxarifado de obra",
+  equipmentLabel: "Controle de equipamentos audiovisuais",
 };
 
 const EN: BarcodeToolSeoCopy = {
@@ -186,6 +195,8 @@ const EN: BarcodeToolSeoCopy = {
   inventoryAppLabel: "Inventory control app",
   vsPlanilhaLabel: "Spreadsheet vs system",
   barcodeStockLabel: "Barcode inventory control",
+  constructionLabel: "Construction inventory control",
+  equipmentLabel: "Audiovisual equipment tracking",
 };
 
 const FR: BarcodeToolSeoCopy = {
@@ -217,6 +228,8 @@ const FR: BarcodeToolSeoCopy = {
   inventoryAppLabel: "Application de stock",
   vsPlanilhaLabel: "Tableur vs système",
   barcodeStockLabel: "Stock avec code-barres",
+  constructionLabel: "Gestion de stock de chantier",
+  equipmentLabel: "Suivi du matériel audiovisuel",
 };
 
 export function getBarcodeToolSeoCopy(

@@ -75,6 +75,10 @@ export const CONSTRUCTION_PROOF = {
       a: "Não para o fluxo operacional de entrada, saída e ferramenta. O Purple Stock cobre movimentação, QR e saldo por local. Orçamento, medições e fiscal ficam no sistema que você já usa, se houver.",
     },
     {
+      q: "Como começar a usar um sistema de almoxarifado de obra?",
+      a: "Cadastre uma obra e o depósito central como locais. Registre o saldo inicial dos materiais, etiquete as ferramentas críticas e treine o almoxarife para lançar entrada e retirada no celular. Confira o saldo físico ao fim da primeira semana antes de ampliar para outros canteiros.",
+    },
+    {
       q: "Como controlar ferramentas e EPI no canteiro?",
       a: "Etiquete o que dói perder (furadeira, andaime, nível) e faça check-out com responsável. EPI pode ter controle mais simples de quantidade; o extravio caro é o que justifica etiqueta e histórico.",
     },

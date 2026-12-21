@@ -251,9 +251,9 @@ export const industriesData: IndustryRecord[] = [
     slug: "construction",
     image: "/images/building-800x600.webp",
     imageAlt: "Canteiro de obras com materiais de construção no almoxarifado",
-    seoHeadline: "Almoxarifado de obra: materiais e ferramentas com QR Code",
+    seoHeadline: "Sistema de controle de almoxarifado de obra com QR Code",
     description:
-      "Almoxarifado de obra é o estoque do canteiro: materiais, ferramentas e EPI ligados a uma obra, não a uma loja. Construtoras e empreiteiras usam o Purple Stock para registrar entrada, retirada com responsável e conferência no celular — e parar de perder item na planilha.",
+      "Controle materiais, ferramentas e EPI de cada canteiro no celular. Com o sistema de almoxarifado de obra do Purple Stock, construtoras e empreiteiras registram o recebimento, a retirada com responsável e a transferência entre obras com QR Code e saldo atualizado por local.",
     benefits: [
       "Saldo de materiais por obra e canteiro",
       "Ferramentas e equipamentos com responsável",
@@ -302,8 +302,9 @@ export const industriesData: IndustryRecord[] = [
     name: "Odontológico",
     slug: "odontologico",
     image: "/images/odontologico-equipamentos.webp",
+    seoHeadline: "Controle de estoque odontológico e equipamentos com QR Code",
     description:
-      "Controle equipamentos odontológicos, instrumentais e kits por consultório, técnico ou cliente. Check-in/check-out com QR Code para clínicas, labs e empresas que prestam serviço em equipamentos dentários.",
+      "Controle o estoque de insumos, equipamentos odontológicos, instrumentais e kits por consultório ou laboratório. Registre entrada, saída, check-in e check-out com QR Code e histórico por responsável.",
     benefits: [
       "Check-in/check-out de equipamentos e kits",
       "QR Code em ativos e caixas de instrumental",
@@ -454,9 +455,9 @@ export const industriesData: IndustryRecord[] = [
     name: "Produção Audiovisual",
     slug: "audiovisual",
     image: "/images/audio-visual-1.jpg",
-    seoHeadline: "Locação audiovisual: quem levou, o prazo e o que voltou",
+    seoHeadline: "Controle de equipamentos audiovisuais e locação com QR Code",
     description:
-      "Check-out com responsável, prazo e conferência na volta. Locadoras, produtoras e cinema marcam avaria no celular — sem planilha paralela.",
+      "Gerencie câmeras, lentes, iluminação e áudio em produtoras e locadoras. O Purple Stock registra a saída com responsável, projeto e prazo, e a conferência dos equipamentos no retorno com QR Code no celular.",
     benefits: [
       "Check-in/check-out por projeto, set ou diária de cinema",
       "QR Code em cada equipamento e acessório crítico",
@@ -484,9 +485,9 @@ export const industriesData: IndustryRecord[] = [
     name: "Eventos",
     slug: "events",
     image: "/images/events-2.jpg",
-    seoHeadline: "Locação de evento: o que saiu no caminhão e o que voltou",
+    seoHeadline: "Controle de equipamentos para locação de eventos com QR Code",
     description:
-      "Carga, festa e descarga com responsável. Locadoras, casas de festa e montadoras veem o que faltou e o que avariou no retorno.",
+      "Controle som, iluminação, painéis e mobiliário do depósito ao evento. Registre a carga e a descarga com QR Code, identifique o responsável pela retirada e confira avarias e devoluções após a desmontagem.",
     benefits: [
       "Equipamentos e materiais vinculados ao evento",
       "Check-in/check-out rápido na carga e descarga",

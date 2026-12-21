@@ -18,19 +18,19 @@ export type IndustrySerpCopy = {
 
 export const INDUSTRY_SERP_COPY_BY_SLUG: Record<string, IndustrySerpCopy> = {
   audiovisual: {
-    title: "Locação de AV para cinema: check-in com QR",
+    title: "Controle de locação audiovisual com QR Code",
     description:
-      "Locadoras e produtoras de cinema: check-out com responsável, prazo e conferência na volta. Marca avaria no celular. Fale no WhatsApp.",
+      "Controle equipamentos de locadoras e produtoras com QR Code: saída por responsável, prazo, avarias e conferência no retorno. Fale no WhatsApp.",
   },
   events: {
-    title: "Locação de evento: carga, descarga e volta",
+    title: "Locação de eventos: check-in de equipamentos",
     description:
-      "Locadoras, casas de festa e montadoras: o que saiu no caminhão, com quem está e o que voltou com avaria. QR no celular. Fale no WhatsApp.",
+      "Locadoras de som, luz e mobiliário: controle a carga do caminhão e a devolução de equipamentos com QR Code e responsável. Fale no WhatsApp.",
   },
   odontologico: {
-    title: "Controle de Equipamentos Odontológicos com QR Code e Check-in",
+    title: "Controle de Estoque Odontológico com QR Code",
     description:
-      "Gestão de equipamentos dentários, kits e instrumentais: check-in/check-out, responsável e histórico. Para clínicas, labs e prestadores de serviço. Teste grátis.",
+      "Controle de estoque odontológico para clínicas e laboratórios: insumos, instrumentais e equipamentos com QR Code, saldo e histórico. Teste grátis.",
   },
   telecomunicacoes: {
     title: "Controle de Equipamentos de Telecom e Kits de Campo com QR Code",
@@ -59,8 +59,8 @@ export const INDUSTRY_SERP_COPY_BY_SLUG: Record<string, IndustrySerpCopy> = {
       "Controle equipamentos, componentes e ferramentas do setor elétrico com mais rastreabilidade e eficiência operacional.",
   },
   construction: {
-    title: "Almoxarifado de Obra: QR Code no canteiro",
-    description: `Almoxarifado de obra com QR Code no canteiro: saldo por obra, retirada com responsável e menos compra emergencial. Teste ${TEAM_PLAN_TRIAL_DAYS} dias, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`,
+    title: "Almoxarifado de Obra: Controle com QR Code",
+    description: `Sistema de almoxarifado de obra: controle materiais, ferramentas e EPI por canteiro com QR Code. Teste ${TEAM_PLAN_TRIAL_DAYS} dias, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`,
   },
 };
 

@@ -62,6 +62,10 @@ export function Footer() {
         href: "/compare/bling-vs-purple-stock",
       },
       {
+        name: "Tiny vs Purple Stock",
+        href: "/compare/tiny-vs-purple-stock",
+      },
+      {
         name: "ContaEstoque vs Purple Stock",
         href: "/compare/contaestoque-vs-purple-stock",
       },

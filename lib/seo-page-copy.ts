@@ -69,6 +69,11 @@ export const BLING_COMPARE_PAGE_TITLE =
 
 export const BLING_COMPARE_PAGE_DESCRIPTION = `Bling cobre loja e nota. Purple Stock cobre QR por unidade em locação e almoxarifado. Compare o recorte e teste 7 dias, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
 
+export const TINY_COMPARE_PATH = "/compare/tiny-vs-purple-stock";
+export const TINY_COMPARE_PAGE_TITLE =
+  "Tiny vs Purple Stock para locação e estoque";
+export const TINY_COMPARE_PAGE_DESCRIPTION = `Tiny (Olist ERP) cobre loja, nota e marketplace. Purple Stock cobre QR por unidade em locação e almoxarifado. Compare o recorte e teste 7 dias, ${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe.`;
+
 export const CONTAESTOQUE_COMPARE_PATH =
   "/compare/contaestoque-vs-purple-stock";
 

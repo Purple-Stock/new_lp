@@ -128,6 +128,12 @@ export async function buildPagesSitemapEntries(
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/compare/tiny-vs-purple-stock`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/compare/contaestoque-vs-purple-stock`,
       lastModified: now,
       changeFrequency: "monthly" as const,

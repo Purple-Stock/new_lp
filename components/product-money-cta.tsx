@@ -13,6 +13,9 @@ type ProductMoneyCtaProps = {
   primaryLabel?: string;
   secondaryLabel?: string;
   pageSection?: "money_hero" | "money_footer";
+  utmSource?: string;
+  utmMedium?: string;
+  utmCampaign?: string;
 };
 
 export function ProductMoneyCta({
@@ -21,6 +24,9 @@ export function ProductMoneyCta({
   primaryLabel = "Começar teste grátis",
   secondaryLabel = "Falar no WhatsApp",
   pageSection = "money_hero",
+  utmSource = "site",
+  utmMedium = "organic",
+  utmCampaign = "product_money",
 }: ProductMoneyCtaProps) {
   const ctaSlot = pageSection === "money_footer" ? "footer" : "hero";
 
@@ -28,9 +34,9 @@ export function ProductMoneyCta({
     <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
       <Link
         href={buildAppSignupUrl({
-          utm_source: "site",
-          utm_medium: "organic",
-          utm_campaign: "product_money",
+          utm_source: utmSource,
+          utm_medium: utmMedium,
+          utm_campaign: utmCampaign,
         })}
         onClick={() => {
           trackSeoCtaClick({

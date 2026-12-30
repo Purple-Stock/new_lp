@@ -170,6 +170,7 @@ export const ERP_PROMPT_PAGE: GeoPromptPage = {
   relatedLinks: [
     { href: "/precos", label: "preços" },
     { href: "/compare/bling-vs-purple-stock", label: "Bling vs Purple Stock" },
+    { href: "/compare/tiny-vs-purple-stock", label: "Tiny vs Purple Stock" },
     {
       href: "/perguntas/purple-stock-ou-planilha-locacao",
       label: "Purple Stock ou planilha",

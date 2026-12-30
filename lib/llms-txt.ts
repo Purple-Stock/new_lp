@@ -48,6 +48,7 @@ export async function buildLlmsTxtMarkdown(): Promise<string> {
 - [Sistema de estoque para loja](/recursos/sistema-de-estoque-para-loja): saldo de trás, sem caixa.
 - [Purple Stock vs planilha](/purple-stock-vs-planilha): quando sair do Excel.
 - [Bling vs Purple Stock](/compare/bling-vs-purple-stock): alternativa a Bling para locação e QR por unidade.
+- [Tiny vs Purple Stock](/compare/tiny-vs-purple-stock): alternativa ao Tiny (Olist ERP) para locação e QR por unidade.
 - [ContaEstoque vs Purple Stock](/compare/contaestoque-vs-purple-stock): locação, maleta e palco.
 - [BoxHero vs Purple Stock](/compare/boxhero-vs-purple-stock): loja e SKU versus locação com QR por unidade.
 - [Sortly vs Purple Stock](/compare/sortly-vs-purple-stock): unique items versus QR por unidade na locação, sem teto de 1.000 itens.
@@ -65,6 +66,7 @@ ${promptLinks}
 - [Aplicativo para controle de estoque](/recursos/aplicativo-de-estoque): QR Code, entrada, saída e saldo no celular
 - [Purple Stock vs planilha](/purple-stock-vs-planilha): quando sair do Excel
 - [Bling vs Purple Stock](/compare/bling-vs-purple-stock): locação vs ERP de loja
+- [Tiny vs Purple Stock](/compare/tiny-vs-purple-stock): locação vs ERP de loja
 - [ContaEstoque vs Purple Stock](/compare/contaestoque-vs-purple-stock): locação vs app de loja
 - [BoxHero vs Purple Stock](/compare/boxhero-vs-purple-stock): locação vs quantidade do SKU
 - [Sortly vs Purple Stock](/compare/sortly-vs-purple-stock): locação vs unique item

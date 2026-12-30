@@ -38,6 +38,9 @@ type ProductMoneyPageProps = {
   footerBody?: string;
   primaryLabel?: string;
   secondaryLabel?: string;
+  utmSource?: string;
+  utmMedium?: string;
+  utmCampaign?: string;
 };
 
 export function ProductMoneyPage({
@@ -62,6 +65,9 @@ export function ProductMoneyPage({
   footerBody = `${TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT} por equipe, sem fidelidade. Comece pelo que some ou pelo que precisa voltar com responsável.`,
   primaryLabel,
   secondaryLabel,
+  utmSource,
+  utmMedium,
+  utmCampaign,
 }: ProductMoneyPageProps) {
   const graph = buildSoftwareLandingGraph({
     path,
@@ -87,6 +93,9 @@ export function ProductMoneyPage({
             whatsappText={whatsappText}
             primaryLabel={primaryLabel}
             secondaryLabel={secondaryLabel}
+            utmSource={utmSource}
+            utmMedium={utmMedium}
+            utmCampaign={utmCampaign}
           />
           <p className="mt-4 text-sm text-white/80">
             {relatedLinks.map((link, index) => (
@@ -172,6 +181,9 @@ export function ProductMoneyPage({
             primaryLabel={primaryLabel}
             secondaryLabel={secondaryLabel}
             pageSection="money_footer"
+            utmSource={utmSource}
+            utmMedium={utmMedium}
+            utmCampaign={utmCampaign}
           />
         </div>
       </section>

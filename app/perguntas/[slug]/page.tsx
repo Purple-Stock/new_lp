@@ -52,9 +52,14 @@ export default async function GeoPromptPageRoute({ params }: PageProps) {
       sections={page.sections}
       faqs={page.faqs}
       relatedLinks={page.relatedLinks}
+      tables={page.tables}
+      steps={page.steps}
       schemaName={page.title}
       schemaDescription={page.description}
       breadcrumbName={page.breadcrumbName}
+      utmSource={page.utmSource}
+      utmMedium={page.utmMedium}
+      utmCampaign={page.utmCampaign}
     />
   );
 }

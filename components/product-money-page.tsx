@@ -3,11 +3,17 @@ import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { JsonLd } from "@/components/json-ld";
 import { ProductMoneyCta } from "@/components/product-money-cta";
+import {
+  MoneyStepsBlock,
+  MoneyTableBlock,
+} from "@/components/money-page-blocks";
 import { buildSoftwareLandingGraph } from "@/lib/structured-data";
 import type {
   CompareRow,
   MoneyPageFaq,
   MoneyPageSection,
+  MoneyPageSteps,
+  MoneyPageTable,
 } from "@/lib/product-money-pages";
 import { TEAM_PLAN_MONTHLY_PRICE_DISPLAY_PT } from "@/lib/pricing";
 
@@ -29,6 +35,8 @@ type ProductMoneyPageProps = {
   compareTitle?: string;
   compareLeftLabel?: string;
   compareRightLabel?: string;
+  tables?: MoneyPageTable[];
+  steps?: MoneyPageSteps;
   schemaName: string;
   schemaDescription: string;
   breadcrumbName: string;
@@ -56,6 +64,8 @@ export function ProductMoneyPage({
   compareTitle = "Planilha vs Purple Stock",
   compareLeftLabel = "Planilha",
   compareRightLabel = "Purple Stock",
+  tables,
+  steps,
   schemaName,
   schemaDescription,
   breadcrumbName,
@@ -127,6 +137,8 @@ export function ProductMoneyPage({
           </section>
         ))}
 
+        {steps ? <MoneyStepsBlock steps={steps} /> : null}
+
         {compareRows ? (
           <section className="mb-12 overflow-x-auto">
             <h2 className="text-2xl font-bold text-gray-900">{compareTitle}</h2>
@@ -152,6 +164,10 @@ export function ProductMoneyPage({
             </table>
           </section>
         ) : null}
+
+        {tables?.map((table) => (
+          <MoneyTableBlock key={table.title} table={table} />
+        ))}
 
         <section className="mb-12">
           <h2 className="text-2xl font-bold text-gray-900">{faqTitle}</h2>

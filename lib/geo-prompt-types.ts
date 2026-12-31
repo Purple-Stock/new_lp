@@ -1,4 +1,9 @@
-import type { MoneyPageFaq, MoneyPageSection } from "@/lib/product-money-pages";
+import type {
+  MoneyPageFaq,
+  MoneyPageSection,
+  MoneyPageSteps,
+  MoneyPageTable,
+} from "@/lib/product-money-pages";
 
 export type GeoPromptRelatedLink = {
   href: string;
@@ -18,4 +23,9 @@ export type GeoPromptPage = {
   sections: MoneyPageSection[];
   faqs: MoneyPageFaq[];
   relatedLinks: GeoPromptRelatedLink[];
+  tables?: MoneyPageTable[];
+  steps?: MoneyPageSteps;
+  utmSource?: string;
+  utmMedium?: string;
+  utmCampaign?: string;
 };

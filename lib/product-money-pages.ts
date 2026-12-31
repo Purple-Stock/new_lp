@@ -18,6 +18,18 @@ export type MoneyPageFaq = {
   a: string;
 };
 
+export type MoneyPageTable = {
+  title: string;
+  columnLabels: string[];
+  rows: string[][];
+  note?: string;
+};
+
+export type MoneyPageSteps = {
+  title: string;
+  items: { title: string; text: string }[];
+};
+
 export type CompareRow = {
   label: string;
   planilha: string;

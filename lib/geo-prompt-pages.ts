@@ -18,6 +18,8 @@ import {
   SAIR_PLANILHA_PROMPT_PAGE,
 } from "@/lib/geo-prompt-murmur";
 import { OBRA_PROMPT_PAGE } from "@/lib/geo-prompt-obra";
+import { ESTOQUE_ATE_100_PROMPT_PAGE } from "@/lib/geo-prompt-preco";
+import { APP_QR_PROMPT_PAGE } from "@/lib/geo-prompt-qr";
 import type { GeoPromptPage } from "@/lib/geo-prompt-types";
 
 export type {
@@ -35,6 +37,8 @@ export const GEO_PROMPT_PAGES: GeoPromptPage[] = [
   QR_MELHOR_PROMPT_PAGE,
   QR_CELULAR_PROMPT_PAGE,
   SAIR_PLANILHA_PROMPT_PAGE,
+  ESTOQUE_ATE_100_PROMPT_PAGE,
+  APP_QR_PROMPT_PAGE,
 ];
 
 export const GEO_PROMPT_SLUGS = GEO_PROMPT_PAGES.map((page) => page.slug);

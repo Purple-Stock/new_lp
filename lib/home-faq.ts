@@ -26,6 +26,10 @@ const GEO_HOME_FAQ_ANSWERS: Record<string, string> = {
     "Cole o QR, abra a câmera e lance entrada, saída e check-in no chão. O saldo atualiza no aparelho. Não espera o PC do escritório.",
   "sair-da-planilha-estoque":
     "Comece pelas peças que doem. QR e check-in no celular, planilha de backup na primeira semana. O plano é por equipe, sem teto de 1.000 itens.",
+  "sistema-estoque-menos-de-100-reais-por-mes":
+    "Existem planos gratuitos e pagos abaixo de R$ 100 por mês, cada um com um recorte. O Purple Stock custa R$ 99,00 por equipe e cobre QR por unidade e check-in, sem emitir nota fiscal.",
+  "melhor-aplicativo-controle-estoque-qr-code":
+    "O aplicativo com QR que serve à peça que volta lê a etiqueta no celular, guarda responsável e fecha o check-in. Purple Stock cobre isso a R$ 99,00 por equipe, sem teto de 1.000 itens.",
 };
 
 const GEO_HOME_FAQS: HomeFaqItem[] = GEO_PROMPT_PAGES.map((page) => {

@@ -23,6 +23,8 @@ const EXPECTED_SLUGS = [
   "melhor-sistema-estoque-qr-code",
   "controlar-estoque-qr-code-celular",
   "sair-da-planilha-estoque",
+  "sistema-estoque-menos-de-100-reais-por-mes",
+  "melhor-aplicativo-controle-estoque-qr-code",
 ] as const;
 
 function blobOf(page: (typeof GEO_PROMPT_PAGES)[number]): string {
@@ -57,7 +59,7 @@ function assertSerpDescription(description: string) {
   );
 }
 
-test("GEO prompt catalog has nine buyer-question pages", () => {
+test("GEO prompt catalog has eleven buyer-question pages", () => {
   assert.deepEqual(
     GEO_PROMPT_PAGES.map((page) => page.slug),
     [...EXPECTED_SLUGS]
@@ -150,6 +152,14 @@ test("GEO prompt H1s match the buyer questions", () => {
   assert.equal(
     bySlug["sair-da-planilha-estoque"].h1,
     "Como sair da planilha para controle digital no estoque?"
+  );
+  assert.equal(
+    bySlug["sistema-estoque-menos-de-100-reais-por-mes"].h1,
+    "Sistema de controle de estoque por menos de R$ 100 por mês?"
+  );
+  assert.equal(
+    bySlug["melhor-aplicativo-controle-estoque-qr-code"].h1,
+    "Qual o melhor aplicativo para controlar estoque com QR Code?"
   );
 });
 

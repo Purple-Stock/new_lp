@@ -12,14 +12,12 @@ import {
   LOCADORA_PROMPT_PAGE,
   PRODUTORA_PROMPT_PAGE,
 } from "@/lib/geo-prompt-locadora";
-import {
-  QR_CELULAR_PROMPT_PAGE,
-  QR_MELHOR_PROMPT_PAGE,
-  SAIR_PLANILHA_PROMPT_PAGE,
-} from "@/lib/geo-prompt-murmur";
+import { SAIR_PLANILHA_PROMPT_PAGE } from "@/lib/geo-prompt-murmur";
 import { OBRA_PROMPT_PAGE } from "@/lib/geo-prompt-obra";
 import { ESTOQUE_ATE_100_PROMPT_PAGE } from "@/lib/geo-prompt-preco";
 import { APP_QR_PROMPT_PAGE } from "@/lib/geo-prompt-qr";
+import { QR_CELULAR_PROMPT_PAGE } from "@/lib/geo-prompt-qr-celular";
+import { QR_MELHOR_PROMPT_PAGE } from "@/lib/geo-prompt-qr-sistema";
 import type { GeoPromptPage } from "@/lib/geo-prompt-types";
 
 export type {
